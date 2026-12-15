@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oscar Uche Nzube | Data Analyst</title>
-<meta name="description" content="Portfolio of Uche Oscar Nzube, statistics graduate and junior data analyst.">
+<title>Oscar Uche | Entry-Level Data Analyst</title>
+<meta name="description" content="Portfolio of Oscar Uche, entry-level data analyst with a B.Tech in Statistics. Excel, SPSS, SQL and Power BI projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
@@ -12,32 +12,40 @@
 :root{--floor:#14283d;--line:#f4f1ea;--gold:#e8b830;--ink:#1b2430;--paper:#f7f5f0;--muted:#5b6674}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:1.1rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+body{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:1.1rem;line-height:1.65;color:var(--ink);background:var(--paper);overflow-wrap:break-word}
 h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
 a{color:inherit}
 a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.hero{background:var(--floor);color:var(--line);position:relative;overflow:hidden;padding:5rem 1.5rem 4rem}
+
+/* Side spacing lives on .wrap only, so every section keeps the same gap from the screen edge */
+.wrap{max-width:860px;margin:0 auto;padding-left:1.5rem;padding-right:1.5rem;position:relative}
+
+.hero{background:var(--floor);color:var(--line);position:relative;overflow:hidden;padding-top:5rem;padding-bottom:4rem}
 .court{position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:min(70vw,640px);opacity:.28}
-.wrap{max-width:860px;margin:0 auto;position:relative}
 .hero h1{font-size:clamp(2.8rem,9vw,5.5rem);font-weight:700;letter-spacing:.01em}
 .hero p{max-width:34rem;margin:1.2rem 0 2rem;font-size:1.25rem}
 .btns{display:flex;gap:.8rem;flex-wrap:wrap}
 .btn{display:inline-block;padding:.7rem 1.3rem;border:2px solid var(--line);text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:1.2rem}
 .btn.main{background:var(--gold);border-color:var(--gold);color:var(--floor)}
-section{padding:3.5rem 1.5rem}
+
+section{padding-top:3.5rem;padding-bottom:3.5rem}
+#about{background:#ece8df}
 h2{font-size:2.4rem;font-weight:700;margin-bottom:1.2rem}
+h3.sub{margin:1.8rem 0 .6rem;font-size:1.6rem;font-weight:600}
+
 .project{border-left:6px solid var(--floor);padding:.2rem 0 .2rem 1.4rem;margin-bottom:2.4rem}
 .project h3{font-size:1.8rem;font-weight:600}
 .meta{color:var(--muted);font-size:.95rem;margin:.3rem 0 .8rem}
 .stats{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin:1rem 0;padding:0;list-style:none}
 .stats li{font-size:1rem}
 .stats b{font-family:"Barlow Condensed",sans-serif;font-size:1.6rem;color:var(--floor);margin-right:.3rem}
-.todo{border-left-color:var(--gold);color:var(--muted)}
 .tags{font-size:.95rem;color:var(--muted)}
 .skills{padding-left:1.2rem}.skills li{margin-bottom:.35rem}
-footer{background:var(--floor);color:var(--line);padding:3rem 1.5rem}
+
+footer{background:var(--floor);color:var(--line);padding-top:3rem;padding-bottom:3rem}
 footer a{color:var(--gold)}
-@media(max-width:560px){.skills{columns:1}.court{right:-35%;width:110vw}}
+
+@media(max-width:560px){.court{right:-35%;width:110vw}}
 @media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
 </style>
 </head>
@@ -50,8 +58,8 @@ footer a{color:var(--gold)}
     <path d="M170 40h60"/><circle cx="200" cy="52" r="9"/>
   </svg>
   <div class="wrap">
-    <h1>Uche Oscar Nzube</h1>
-    <p>Junior data analyst with a statistics degree. I turn messy numbers into clear answers, starting with sport.</p>
+    <h1>Oscar Uche</h1>
+    <p>Entry-level data analyst with a statistics degree. I turn messy numbers into clear answers, starting with sport. Open to remote, hybrid and on-site roles.</p>
     <div class="btns">
       <a class="btn main" href="#about">About me</a>
       <a class="btn" href="#contact">Get in touch</a>
@@ -63,41 +71,56 @@ footer a{color:var(--gold)}
 <section id="projects"><div class="wrap">
   <h2>Projects</h2>
 
-  <div style="border:1px solid #ccc; border-radius:12px; padding:20px; margin-top:16px; max-width:760px;">
+  <article class="project">
     <h3>E-Commerce Sales &amp; Profitability Analysis</h3>
     <p>An Excel analysis of 1,500 order line items from Data Forge Challenge #002, looking at where an online store makes and loses money.</p>
-    <p>I found that 35% of line items lose money, five sub-categories sell well but still make a loss, and Credit Card payments have the best margin (14.5%) while UPI has the lowest (4.8%). I built the full dashboard myself with PivotTables, PivotCharts and formulas.</p>
-    <p><strong>Tools:</strong> Excel, PivotTables, PivotCharts, formulas</p>
-    <p>The dashboard and full write-up are on my <a href="https://github.com/uo-scar/ecommerce-sales-analysis" target="_blank" rel="noopener">GitHub</a>.</p>
-  </div>
+    <ul class="stats">
+      <li><b>35%</b>of line items lose money</li>
+      <li><b>14.5%</b>margin on Credit Card payments</li>
+      <li><b>4.8%</b>margin on UPI payments</li>
+    </ul>
+    <p>Five sub-categories sell well but still make a loss. I built the full dashboard myself with PivotTables, PivotCharts and formulas.</p>
+    <p class="tags"><b>Tools:</b> Excel, PivotTables, PivotCharts, formulas</p>
+    <p>The dashboard and full write-up are on <a href="https://github.com/uo-scar/ecommerce-sales-analysis">GitHub</a>.</p>
+  </article>
 
-  <div style="border:1px solid #ccc; border-radius:12px; padding:20px; margin-top:16px; max-width:760px;">
+  <article class="project">
     <h3>Statistical Investigation of Basketball Scoring</h3>
     <p>A statistical analysis of 28 Rivers Hoopers matches, testing how well six team performance indicators explain the points the team scored.</p>
-    <p>I found that no single statistic was significantly correlated with scoring on its own, but together the six explained about 43% of the variation in points (R² = 0.428). Free-throw percentage and rebounds stood out in the model. I also ran diagnostic checks before trusting the results.</p>
-    <p><strong>Tools:</strong> SPSS, Excel, correlation, multiple regression, model diagnostics</p>
-    <p>The full write-up is on my <a href="https://github.com/uo-scar/Basketball-Performance-Analysis" target="_blank" rel="noopener">GitHub</a>.</p>
-  </div>
+    <ul class="stats">
+      <li><b>28</b>matches analysed</li>
+      <li><b>43%</b>of the variation in points explained (R&sup2; = 0.428)</li>
+    </ul>
+    <p>No single statistic was significantly correlated with scoring on its own, but together the six explained about 43% of the variation in points. Free-throw percentage and rebounds stood out in the model. I also ran diagnostic checks before trusting the results.</p>
+    <p class="tags"><b>Tools:</b> SPSS, Excel, correlation, multiple regression, model diagnostics</p>
+    <p>The full write-up is on <a href="https://github.com/uo-scar/Basketball-Performance-Analysis">GitHub</a>.</p>
+  </article>
 </div></section>
-  
+
+<section id="about"><div class="wrap">
   <h2>About Me</h2>
-  <p>Hi, I am Oscar Uche Nzube, a Junior Analyst with a growing interest in Data Analytics, Business Intelligence, and Technology.</p>
+  <p>Hi, I&rsquo;m Oscar Uche, a Statistics graduate from the Federal University of Technology, Owerri (FUTO) with a growing interest in Data Analytics, Business Intelligence, and technology.</p>
   <p>My background in Statistics has taught me to look beyond numbers and ask better questions: What is happening? Why is it happening? And what can the data tell us about what to do next?</p>
-  <p>I enjoy turning raw, messy data into insights that are easier to understand and useful for decision-making. I am currently building my practical skills across Excel, SQL, Power BI, Python, and statistical analysis, while working on projects that mirror real-world business problems.</p>
+  <p>I enjoy turning raw, messy data into insights that are easier to understand and useful for decision-making. I&rsquo;m currently building my practical skills across Excel, SQL, Power BI, Python, and statistical analysis, while working on projects that mirror real-world business problems.</p>
   <p>My academic background also gave me the opportunity to work with real-world data through my final-year research project, where I statistically analysed factors affecting the performance of the Rivers Hoopers Basketball Club.</p>
-  <p>Beyond analytics, I am curious about technology, cybersecurity, sports analytics, and software. And I am interested in exploring where these areas intersect with data.</p>
-  <h3 style="margin:1.8rem 0 .6rem;font-size:1.6rem">What I am Working With</h3>
+  <p>Beyond analytics, I&rsquo;m curious about technology, cybersecurity, sports analytics, and software, and I&rsquo;m interested in exploring where these areas intersect with data.</p>
+
+  <h3 class="sub">Certification</h3>
+  <p>Google Data Analytics Professional Certificate (Coursera, December 2026)</p>
+
+  <h3 class="sub">What I&rsquo;m Working With</h3>
   <ul class="skills">
     <li><b>Excel:</b> data cleaning, analysis, PivotTables, dashboards</li>
-    <li><b>SQL:</b> data querying and exploration</li>
-    <li><b>Power BI:</b> data visualization and business intelligence</li>
-    <li><b>Python:</b> currently developing my data analysis skills</li>
-    <li><b>Statistics:</b> descriptive statistics, correlation, regression, and research</li>
+    <li><b>SPSS:</b> descriptive statistics, correlation, multiple regression</li>
+    <li><b>SQL:</b> querying and exploring data, building skills through practice projects</li>
+    <li><b>Power BI:</b> data visualization and business intelligence, currently building a project</li>
+    <li><b>Python:</b> foundational, currently learning it for data cleaning and analysis</li>
   </ul>
-  <h3 style="margin:1.8rem 0 .6rem;font-size:1.6rem">What I am Looking For</h3>
-  <p>I am currently building my portfolio, gaining practical experience, and looking for opportunities where I can learn, contribute, and grow as a data professional.</p>
-  <p>This is a record of that journey: the projects I build, the problems I solve, and the skills I develop along the way.</p>
-  <p><b>Still learning. Still building. Still piloting. </b></p>
+
+  <h3 class="sub">What I&rsquo;m Looking For</h3>
+  <p>I&rsquo;m looking for an entry-level Data Analyst or BI Analyst role (remote, hybrid or on-site) where I can use SQL, Power BI and Excel on real business problems, and keep growing as an analyst.</p>
+  <p>This site is a record of that journey: the projects I build, the problems I solve, and the skills I develop along the way.</p>
+  <p><b>Still learning. Still building. Still improving.</b></p>
 </div></section>
 </main>
 
